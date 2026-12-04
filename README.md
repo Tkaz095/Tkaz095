@@ -23,7 +23,7 @@
 
 ---
 
-### 🛠 Công nghệ sử dụngT
+### 🛠 Công nghệ sử dụng
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,postgresql,mongodb,git,github,vscode,orca,figma,lovable,bolt&perline=8&theme=dark" />
