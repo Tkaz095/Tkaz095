@@ -1,5 +1,5 @@
 <!-- Banner đầu trang -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Xin%20chào,%20mình%20là%20Tkaz095&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Xin%20chào,%20Tui%20là%20Kiên&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
 <!-- Dòng chữ tự gõ -->
 <p align="center">
